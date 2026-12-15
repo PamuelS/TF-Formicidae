@@ -6,4 +6,4 @@ La seguente folder racchiude i risultati ottenuti dalle analisi PGLS, che è sta
 snakemake -s snakefile_pgls_three_pheno.smk --cores 1
 ```
 
-A differenza delle precedenti analisi, sono stati modificati gli input per studiare in modo più completo il polimorfismo della casta delle operaie. Nello specifico, [l'albero utilizzato](../../02_orthology/05_tree/02_tree_dropped_tip) racchiude 170 specie di formiche
+A differenza delle precedenti analisi, sono stati modificati gli input per studiare in modo più completo il polimorfismo della casta delle operaie. Nello specifico, [l'albero utilizzato](../../02_orthology/05_tree/02_tree_dropped_tip) racchiude 170 specie di formiche `tree_pruned.nwk`.
